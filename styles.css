@@ -232,6 +232,113 @@ footer ul {
     cursor: pointer;
 }
 
-    .amount-option:hover {
+.amount-option:hover {
         border-color: #008A97;
+   }
+
+@media (max-width: 768px) {
+    img {
+        max-width: 100%;
     }
+
+    header {
+        flex-direction: column;
+        text-align: center;
+        padding: 15px;
+    }
+
+    .header-picture {
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+
+    nav {
+        padding: 0 10px;
+        text-align: center;
+    }
+
+        nav a {
+            padding: 10px 12px;
+        }
+
+    .columns,
+    .cards {
+        flex-direction: column;
+    }
+
+    .community-banner {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 10px;
+        padding: 20px 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    main {
+        width: 94%;
+    }
+
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    .welcome {
+        padding: 15px;
+    }
+
+    .button {
+        display: block;
+        text-align: center;
+    }
+
+    .amount-options {
+        flex-direction: column;
+    }
+}
+
+@media print {
+    body {
+        background-color: #FFFFFF;
+        color: #000000;
+        font-size: 12pt;
+    }
+
+    header {
+        background-color: transparent;
+        border-bottom: 2px solid #000000;
+    }
+
+        header h1 {
+            color: #000000;
+        }
+
+    nav,
+    footer,
+    .button {
+        display: none;
+    }
+
+    .columns,
+    .cards {
+        display: block;
+    }
+
+    .welcome,
+    .card,
+    .news {
+        border: 1px solid #999999;
+        background-color: #FFFFFF;
+        margin-bottom: 10px;
+        page-break-inside: avoid;
+    }
+
+    a[href^="http"]::after {
+        content: " (" attr(href) ")";
+        font-size: 0.8em;
+    }
+}
